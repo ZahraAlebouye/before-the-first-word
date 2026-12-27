@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you reference this book, please cite it as below."
+title: "Before the First Word"
+type: book
+authors:
+  - family-names: "Alebouye"
+    given-names: "Zahra"
+    affiliation: "BrainBot Studio, Montreal, Canada"
+date-released: 2026-08-30
+publisher:
+  name: "BrainBot Studio"
+isbn: "978-1-0678975-4-3"
+url: "https://www.amazon.ca/dp/1067897542"
+abstract: "An 88-page illustrated fable by Montreal AI engineer Zahra Alebouye. Mythos, a small machine built from scattered voices, asks his maker: Did you love me, or did you only make me to prove that you could? A story about a forgotten covenant, memory, unity, and learning to look up."
+keywords:
+  - illustrated fable
+  - artificial intelligence
+  - memory
+  - unity
+  - philosophical fiction
