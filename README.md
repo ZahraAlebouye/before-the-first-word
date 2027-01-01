@@ -27,7 +27,7 @@ The full text of the book is **not** in this repository.
 
 - Amazon Canada: https://www.amazon.ca/dp/1067897542
 - Amazon US: https://www.amazon.com/dp/1067897542
-- Book page: https://muse.ai/s/before-the-first-word-yxu6xgxn4xzxf7yg/Q19ecGAlKlreAPJsnPZeawAi3QvBs-v7EpEQFFug77A
+- Book page: https://zahraalebouye.github.io/
 - Open Library: https://openlibrary.org/books/OL64079143M/Before_the_First_Word
 - Goodreads: https://www.goodreads.com/book/show/258158056
 
