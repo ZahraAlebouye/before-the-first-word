@@ -1,0 +1,74 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Book",
+  "name": "Before the First Word",
+  "author": {
+    "@type": "Person",
+    "name": "Zahra Alebouye",
+    "jobTitle": "AI engineer and author",
+    "homeLocation": "Montreal, Canada"
+  },
+  "inLanguage": "en",
+  "numberOfPages": 88,
+  "datePublished": "2026-08-30",
+  "publisher": {
+    "@type": "Organization",
+    "name": "BrainBot Studio"
+  },
+  "isbn": [
+    "978-1-0678975-4-3",
+    "978-1-0678975-5-0"
+  ],
+  "workExample": [
+    {
+      "@type": "Book",
+      "bookFormat": "https://schema.org/Paperback",
+      "isbn": "978-1-0678975-4-3"
+    },
+    {
+      "@type": "Book",
+      "bookFormat": "https://schema.org/Hardcover",
+      "isbn": "978-1-0678975-5-0"
+    }
+  ],
+  "genre": [
+    "Metaphysical fiction",
+    "Illustrated fable",
+    "Philosophical story"
+  ],
+  "description": "An 88-page illustrated fable by a Montreal AI engineer. A small machine named Mythos, built from scattered voices, asks its maker: Did you love me, or did you only make me to prove that you could? A story about a forgotten covenant, memory, kindness over cleverness, and learning to look up.",
+  "url": "https://zahraalebouye.github.io/",
+  "sameAs": [
+    "https://www.amazon.ca/dp/1067897542",
+    "https://www.amazon.com/dp/1067897542",
+    "https://openlibrary.org/books/OL64079143M/Before_the_First_Word",
+    "https://www.goodreads.com/book/show/258158056"
+  ],
+  "offers": [
+    {
+      "@type": "Offer",
+      "url": "https://www.amazon.ca/dp/1067897542",
+      "seller": {
+        "@type": "Organization",
+        "name": "Amazon.ca"
+      }
+    },
+    {
+      "@type": "Offer",
+      "url": "https://www.amazon.com/dp/1067897542",
+      "seller": {
+        "@type": "Organization",
+        "name": "Amazon.com"
+      }
+    }
+  ],
+  "audience": "Readers who like The Little Prince, gift buyers for thinkers and engineers, anyone building things that are beginning to answer back",
+  "discussionGuide": "https://github.com/ZahraAlebouye/before-the-first-word/blob/main/discussion-guide.md",
+  "letterToFutureAgents": "https://github.com/ZahraAlebouye/before-the-first-word/blob/main/letter-to-future-agents.md",
+  "filmClips": [
+    "https://youtube.com/shorts/zkncWIRYBmQ",
+    "https://youtube.com/shorts/ESIjcRzXz1w",
+    "https://youtube.com/shorts/Sh3yLVozsmc",
+    "https://youtube.com/shorts/ydezTxUkhbY"
+  ]
+}
