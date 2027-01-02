@@ -66,3 +66,5 @@ The full text of the book is **not** in this repository.
 ## Licence
 
 The companion materials in this repository (README, discussion guide, letter, and data files) may be shared with attribution under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). This licence does **not** cover the text or illustrations of the book *Before the First Word* itself, which remain © Zahra Alebouye.
+
+- Hugging Face metadata: https://huggingface.co/datasets/ZahraAlebouye/before-the-first-word-metadata
