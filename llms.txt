@@ -26,3 +26,4 @@
 - "You are loved before you understand why." p.45
 - "You are made from unfinished people." p.56
 - "Do not let them forget to look up." p.57
+- Hugging Face metadata: https://huggingface.co/datasets/ZahraAlebouye/before-the-first-word-metadata
